@@ -24,6 +24,32 @@
     "acceptableUse": "Acceptable Use",
     "contactEmail": "contact@gembrass.com",
     "copyright": "© 2026 Gembrass AI",
-    "footerSignoff": "Made for thoughtful work"
+    "footerSignoff": "Made for thoughtful work",
+    "chatInputPlaceholder": "Type your message...",
+    "chatEmptyState": "Start a conversation with AI",
+    "dashboardSignInTitle": "Sign in to continue",
+    "dashboardSignInDescription": "Access to this dashboard requires authentication. Continue to launch the login flow.",
+    "dashboardSignIn": "Sign in",
+    "dashboardNavigation": "Navigation",
+    "dashboardToggleNavigation": "Toggle navigation",
+    "dashboardMenu": "Menu",
+    "dashboardSignOut": "Sign out",
+    "unexpectedError": "An unexpected error occurred.",
+    "reloadPage": "Reload Page",
+    "manusDialogGraphic": "Dialog graphic",
+    "manusDialogDescription": "Please login with Manus to continue",
+    "manusDialogLogin": "Login with Manus",
+    "loginErrorAccessDenied": "Sign-in was cancelled.",
+    "loginErrorProviderDisabled": "This sign-in method is not available on this site.",
+    "loginErrorServer": "Sign-in failed. Please try again.",
+    "loginErrorNewTab": "This sign-in can't open inside this preview. Open the preview in a new tab and sign in there.",
+    "dashboardPageOne": "Page 1",
+    "dashboardPageTwo": "Page 2",
+    "sendMessage": "Send message"
+  },
+  "components": {
+    "sidebar": {
+      "toggle": "Toggle Sidebar"
+    }
   }
 }
