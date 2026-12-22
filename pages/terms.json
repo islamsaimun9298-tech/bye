@@ -1,0 +1,42 @@
+{
+  "overline": "Gembrass AI · Legal",
+  "titleFirst": "Terms of",
+  "titleSecond": "Service",
+  "leadBefore": "Gembrass AI is operated by Gembrass, an individual business based in Bangladesh. Questions: ",
+  "contact": "contact@gembrass.com",
+  "contactAfter": ".",
+  "contactTitle": "Contact",
+  "contactBodyBefore": "For account, privacy, billing, or service questions, email ",
+  "contactBodyAfter": ". Include the email address on your account and any relevant order reference.",
+  "lastUpdated": "Last updated: December 2026",
+  "backHelp": "Visit the help center",
+  "backHome": "Back to Gembrass AI",
+  "sections": [
+    {
+      "title": "What Gembrass AI provides",
+      "body": "Gembrass AI is an online AI chat workspace. Signed-in users can choose from available language models and send prompts to generate text responses. AI output can be incomplete or wrong. Review important facts and do not rely on the service as legal, medical, financial, or other professional advice."
+    },
+    {
+      "title": "Your account",
+      "body": "Use an email address you control. Sign-in links are personal and should not be shared. You are responsible for activity through your account and for keeping access to your email secure. Contact support if you suspect unauthorized access."
+    },
+    {
+      "title": "Plans and payments",
+      "body": "Plan names, prices, billing intervals, and included features are shown on the pricing page and again at checkout when a paid plan is available. The checkout page identifies the payment provider and any applicable taxes or charges before you confirm. A subscription renews only according to the interval presented at checkout."
+    },
+    {
+      "title": "Cancellation and refunds",
+      "body": "You may request cancellation at any time by emailing contact@gembrass.com with your order reference. You may also use cancellation controls in your purchase confirmation or payment-provider account, if available. Cancellation stops future renewals; access continues through the paid billing period.\n\nYou may request a full refund of the initial subscription charge within 7 calendar days by emailing contact@gembrass.com with your order reference. Renewal charges and partial or unused billing periods are not refundable, except for duplicate or incorrect charges or where applicable law requires otherwise. Approved refunds are returned through the original payment provider."
+    },
+    {
+      "title": "Acceptable use",
+      "body": "You must follow the Acceptable Use Policy. We may limit or suspend access where needed to address misuse, protect users, or comply with law.",
+      "linkText": "Acceptable Use Policy",
+      "linkHref": "/acceptable-use"
+    },
+    {
+      "title": "Changes and availability",
+      "body": "We may update the service or these terms. If a change materially affects a paid subscription, we will provide notice where required. The service is provided subject to applicable law, and features may vary by plan and model."
+    }
+  ]
+}
