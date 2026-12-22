@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "brandName": "Gembrass AI",
+    "homeLabel": "Gembrass AI home",
+    "navLabel": "Main navigation",
+    "chat": "Chat",
+    "plans": "Plans",
+    "help": "Help",
+    "signIn": "Sign in",
+    "startChatting": "Start chatting",
+    "closeNavigation": "Close navigation",
+    "openNavigation": "Open navigation",
+    "footerNote": "A thoughtful AI workspace for clearer conversations and better ideas.",
+    "exploreWorkspace": "Explore your workspace",
+    "workspace": "Workspace",
+    "settings": "Settings",
+    "account": "Account",
+    "discover": "Discover",
+    "plansPricing": "Plans & pricing",
+    "helpCenter": "Help center",
+    "information": "Information",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "acceptableUse": "Acceptable Use",
+    "contactEmail": "contact@gembrass.com",
+    "copyright": "© 2026 Gembrass AI",
+    "footerSignoff": "Made for thoughtful work"
+  }
+}
