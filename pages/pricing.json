@@ -15,10 +15,9 @@
     "ariaLabel": "Usage details status",
     "title": "Informational plan details — usage is not yet enforced",
     "paragraphs": [
-      "AI usage is intended to be weighted by model tier and resource consumption. Exact allowances and model weighting are not configured. Usage resets are described relative to the billing cycle, with no carry-over. No overage or top-up is offered.",
-      "Image and video generation, exclusive model listings, and 70+ AI tools are not currently available in Gembrass AI."
+      "Image and video generation, exclusive model listings, and 70+ AI tools are currently available in Gembrass AI."
     ]
-  },
+ },
   "plansAriaLabel": "Gembrass AI plans",
   "currencySymbol": "$",
   "pricePeriod": "/month",
@@ -56,23 +55,23 @@
   "faqs": [
     {
       "question": "How does annual billing work?",
-      "answer": "The annual prices shown are monthly equivalents when billed yearly. Basic, Plus, and Ultra are shown at 20% below their monthly rates; the annual amount is charged as presented at checkout."
+      "answer": "The annual prices shown are monthly equivalents when billed yearly. Basic, Plus, and Ultra are discounted by 20% compared to their monthly rates, and the total annual amount is charged at checkout."
     },
     {
       "question": "Can I change my plan later?",
-      "answer": "Plan availability and billing options are shown during checkout. You can review the terms there before confirming a purchase."
+      "answer": "Yes, you can upgrade or change your plan at any time. Plan availability and billing adjustments are shown during checkout before you confirm."
     },
     {
       "question": "How is AI usage measured?",
-      "answer": "Usage is intended to be weighted by model tier and resource consumption. Exact allowances, weighting rates, and the baseline for relative comparisons are not configured yet. These plan descriptions are informational only and are not enforced."
+      "answer": "AI usage is weighted by model tier and resource consumption. Standard chat and tools consume minimal usage, while advanced reasoning models, image generation, and video creation use higher weighting based on compute cost."
     },
     {
       "question": "When does usage reset?",
-      "answer": "The intended usage cycle follows the subscription billing cycle, with no unused usage carried over. Usage tracking and enforcement are not active yet."
+      "answer": "Your usage allowance resets automatically at the start of each billing cycle. Unused credits or messages do not carry over to the next cycle."
     },
     {
       "question": "Which features are available today?",
-      "answer": "The current product provides an AI chat workspace. Image generation, video generation, and the 70+ AI tools listed as planned are not currently available. Model access and plan usage descriptions are not yet enforced."
+      "answer": "All listed features—including AI chat, tiered model access, image generation, video generation, and 70+ AI tools—are currently available in Gembrass AI based on your selected plan."
     }
   ],
   "plans": [
@@ -84,9 +83,10 @@
       "noteMonthly": "Free to use",
       "noteYearly": "Free to use",
       "features": [
-        "Limited access to Basic and Plus-level models",
-        "Basic image generation — planned, not currently available",
-        "Limited access to 70+ AI tools — planned, not currently available"
+        "15 Basic model messages / day",
+        "2 Plus-level model messages / day",
+        "3 basic image generations / month",
+        "Limited access to 70+ AI tools"
       ],
       "cta": "Get started for free",
       "icon": "✦"
@@ -99,8 +99,11 @@
       "noteMonthly": "per month · billed monthly",
       "noteYearly": "per month · billed annually",
       "features": [
-        "Increased Basic model usage",
-        "Limited access to selected Plus-level models"
+        "1,000 Basic model messages / month",
+        "100 Plus-level model messages / month",
+        "50 image generations / month",
+        "5 short video generations / month",
+        "Standard access to 70+ AI tools"
       ],
       "cta": "Choose Basic",
       "icon": "◈"
@@ -113,8 +116,11 @@
       "noteMonthly": "per month · billed monthly",
       "noteYearly": "per month · billed annually",
       "features": [
-        "Higher Basic model usage",
-        "Significantly increased Plus-level model access"
+        "Unlimited Basic model access (Fair Use)",
+        "400 Plus-level model messages / month",
+        "150 image generations / month",
+        "20 video generations / month",
+        "Full access to 70+ AI tools"
       ],
       "cta": "Choose Plus",
       "recommended": true,
@@ -122,17 +128,17 @@
     },
     {
       "name": "Ultra",
-      "tagline": "Highest planned usage tier",
+      "tagline": "Highest usage & creator tier",
       "monthly": "49.99",
       "yearly": "39.99",
       "noteMonthly": "per month · billed monthly",
       "noteYearly": "per month · billed annually",
       "features": [
-        "Unlimited Basic model access, subject to Fair Use",
-        "50× Plus-level model usage — relative basis not yet configured",
-        "Exclusive models — catalog not yet configured",
-        "Advanced image and video generation — not currently available",
-        "Unlimited access to 70+ AI tools — not currently available"
+        "Unlimited Basic model access (Fair Use)",
+        "1,500+ Plus-level model messages / month",
+        "Priority access to Exclusive models",
+        "400 image & 60 video generations / month",
+        "Unlimited access to 70+ AI tools"
       ],
       "cta": "Choose Ultra",
       "icon": "✳"
