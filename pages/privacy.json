@@ -1,0 +1,36 @@
+{
+  "overline": "Gembrass AI · Legal",
+  "titleFirst": "Privacy",
+  "titleSecond": "Policy",
+  "leadBefore": "Gembrass AI is operated by Gembrass, an individual business based in Bangladesh. Questions: ",
+  "contact": "contact@gembrass.com",
+  "contactAfter": ".",
+  "contactTitle": "Contact",
+  "contactBodyBefore": "For account, privacy, billing, or service questions, email ",
+  "contactBodyAfter": ". Include the email address on your account and any relevant order reference.",
+  "lastUpdated": "Last updated: December 2026",
+  "backHelp": "Visit the help center",
+  "backHome": "Back to Gembrass AI",
+  "sections": [
+    {
+      "title": "Information we handle",
+      "body": "When you create an account, Gembrass AI stores your email address and account name so it can identify your account. A one-time email sign-in link is sent when you request access. The link expires after 15 minutes. A secure session cookie is used after sign-in."
+    },
+    {
+      "title": "Messages and model providers",
+      "body": "When you send a prompt, Gembrass AI forwards the selected conversation to the model provider needed to generate a response. Do not include information you are not permitted to share. The provider may process prompts under its own terms and privacy practices. Gembrass AI stores conversation history in your browser on this device; clearing browser data can remove it."
+    },
+    {
+      "title": "Payments",
+      "body": "If you choose a paid plan, the payment provider identified during checkout collects and processes payment details. Gembrass AI does not ask you to send payment-card details by email. The provider's checkout will show the applicable amount and billing terms before purchase."
+    },
+    {
+      "title": "Access, deletion, and retention",
+      "body": "Account and sign-in records are held to operate account access. One-time sign-in records expire after 15 minutes; sessions expire after 30 days. Chat history is stored in browser storage. To request access to or deletion of account information, email contact@gembrass.com from the address associated with your account."
+    },
+    {
+      "title": "Cookies and security",
+      "body": "Gembrass AI uses a strictly necessary session cookie for sign-in. We use reasonable technical measures to protect service data, but no internet service can guarantee absolute security. Do not share a sign-in link or session access with another person."
+    }
+  ]
+}
