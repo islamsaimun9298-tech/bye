@@ -1,0 +1,39 @@
+{
+  "eyebrow": "Gembrass Help",
+  "titleFirst": "How can we",
+  "titleSecond": "help you today?",
+  "intro": "Quick answers about Gembrass AI chat, account access, model choice, plans, and privacy.",
+  "browse": "Browse by topic",
+  "topics": [
+    "Chat and models",
+    "Account access",
+    "Plans and billing",
+    "Privacy"
+  ],
+  "sectionLabel": "Gembrass AI · Frequently asked questions",
+  "questions": [
+    {
+      "q": "What can I do with Gembrass AI?",
+      "a": "Gembrass AI is an online AI chat workspace. Sign in, select an available language model, and send a prompt to receive a text response."
+    },
+    {
+      "q": "Can I choose an AI model?",
+      "a": "Choose from the models currently available in the chat model selector. The live catalogue can change as models are added or removed."
+    },
+    {
+      "q": "How do I access my account?",
+      "a": "Account access uses one-time email sign-in links. Enter your email and follow the link sent to you; each link expires after 15 minutes. Never share a sign-in link."
+    },
+    {
+      "q": "How do plans and billing work?",
+      "a": "The Plans & pricing page displays current plan prices. Paid checkout links are not currently configured for every plan; if a plan has no active link, use the support email shown below to ask about availability. Review the billing terms presented by the payment provider before confirming a purchase."
+    },
+    {
+      "q": "How is my chat and personal data handled?",
+      "a": "Chat history is saved in browser storage on this device. Prompts are sent through Gembrass AI to the selected model provider to generate a response. See the Privacy Policy for data-handling details."
+    }
+  ],
+  "contactTitle": "Need help?",
+  "contactBody": "For account, billing, or product questions, email contact@gembrass.com. Include your account email and any order reference.",
+  "contactEmail": "contact@gembrass.com"
+}
