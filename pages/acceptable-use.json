@@ -1,0 +1,36 @@
+{
+  "overline": "Gembrass AI · Legal",
+  "titleFirst": "Acceptable",
+  "titleSecond": "Use",
+  "leadBefore": "Gembrass AI is operated by Gembrass, an individual business based in Bangladesh. Questions: ",
+  "contact": "contact@gembrass.com",
+  "contactAfter": ".",
+  "contactTitle": "Contact",
+  "contactBodyBefore": "For account, privacy, billing, or service questions, email ",
+  "contactBodyAfter": ". Include the email address on your account and any relevant order reference.",
+  "lastUpdated": "Last updated: December 2026",
+  "backHelp": "Visit the help center",
+  "backHome": "Back to Gembrass AI",
+  "sections": [
+    {
+      "title": "Use the service lawfully",
+      "body": "Do not use Gembrass AI to break the law, violate another person's rights, facilitate fraud, impersonate others, or create deceptive or fraudulent records."
+    },
+    {
+      "title": "Protect people and systems",
+      "body": "Do not use the service to create or distribute malware, credentials-stealing tools, instructions for cyber abuse, weapons-making material, or content that facilitates violence, exploitation, or harassment. Do not attempt to bypass account controls, access data without permission, or disrupt the service."
+    },
+    {
+      "title": "Restricted content and services",
+      "body": "Do not use Gembrass AI to generate sexual or pornographic content, non-consensual intimate imagery, sexualized content involving minors, or AI companion and romantic relationship experiences. Do not use it for gambling, investment or trading execution, regulated financial services, fake engagement, or other prohibited activities."
+    },
+    {
+      "title": "Respect model and third-party terms",
+      "body": "Model providers may apply their own safety rules and usage limits. You are responsible for ensuring you have the rights and permissions needed for the content you submit and for how you use generated output."
+    },
+    {
+      "title": "Enforcement",
+      "body": "We may investigate credible reports and restrict access when needed to protect people, comply with law, or respond to payment-provider requirements. Report a concern at contact@gembrass.com."
+    }
+  ]
+}
