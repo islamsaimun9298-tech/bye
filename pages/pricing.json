@@ -1,83 +1,80 @@
 {
-  "version": 1,
-  "content": {
-    "intro": {
-      "eyebrow": "Flexible plans for your workflow",
-      "titleLine1": "Make room for",
-      "titleLine2": "great work.",
-      "description": "Start simply, then choose the level of capacity that fits the way you use Gembrass AI."
-    },
-    "billing": {
-      "ariaLabel": "Billing period",
-      "monthly": "Monthly",
-      "yearly": "Yearly",
-      "saveLabel": "Save 20%"
-    },
-    "usageDisclosure": {
-      "ariaLabel": "Usage details status",
-      "title": "Informational plan details — usage is not yet enforced",
-      "paragraphs": [
-        "AI usage is intended to be weighted by model tier and resource consumption. Exact allowances and model weighting are not configured. Usage resets are described relative to the billing cycle, with no carry-over. No overage or top-up is offered.",
-        "Image and video generation, exclusive model listings, and 70+ AI tools are not currently available in Gembrass AI."
-      ]
-    },
-    "plansAriaLabel": "Gembrass AI plans",
-    "currencySymbol": "$",
-    "pricePeriod": "/month",
-    "recommendedLabel": "Most popular",
-    "planFeatureLabel": "Usage & model access",
-    "unavailablePaidCta": "Contact support",
-    "pricingDisclaimer": {
-      "bold": "Clear pricing, no hidden terms.",
-      "text": "Check the billing interval and total shown before purchase.",
-      "questionLink": "Questions?"
-    },
-    "trust": [
-      {
-        "icon": "shield",
-        "title": "Know what you choose",
-        "description": "Plan and billing details shown up front"
-      },
-      {
-        "icon": "gem",
-        "title": "Room to grow",
-        "description": "Choose a plan that suits your workflow"
-      },
-      {
-        "icon": "help",
-        "title": "Help is close at hand",
-        "description": "Visit the help center with questions"
-      }
-    ],
-    "faqHeading": {
-      "eyebrow": "Straight answers",
-      "titleLead": "Questions about",
-      "titleAccent": "plans?",
-      "description": "Details to help you choose a plan with confidence."
-    },
-    "faqs": [
-      {
-        "question": "How does annual billing work?",
-        "answer": "The annual prices shown are monthly equivalents when billed yearly. Basic, Plus, and Ultra are shown at 20% below their monthly rates; the annual amount is charged as presented at checkout."
-      },
-      {
-        "question": "Can I change my plan later?",
-        "answer": "Plan availability and billing options are shown during checkout. You can review the terms there before confirming a purchase."
-      },
-      {
-        "question": "How is AI usage measured?",
-        "answer": "Usage is intended to be weighted by model tier and resource consumption. Exact allowances, weighting rates, and the baseline for relative comparisons are not configured yet. These plan descriptions are informational only and are not enforced."
-      },
-      {
-        "question": "When does usage reset?",
-        "answer": "The intended usage cycle follows the subscription billing cycle, with no unused usage carried over. Usage tracking and enforcement are not active yet."
-      },
-      {
-        "question": "Which features are available today?",
-        "answer": "The current product provides an AI chat workspace. Image generation, video generation, and the 70+ AI tools listed as planned are not currently available. Model access and plan usage descriptions are not yet enforced."
-      }
+  "intro": {
+    "eyebrow": "Flexible plans for your workflow",
+    "titleLine1": "Make room for",
+    "titleLine2": "great work.",
+    "description": "Start simply, then choose the level of capacity that fits the way you use Gembrass AI."
+  },
+  "billing": {
+    "ariaLabel": "Billing period",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "saveLabel": "Save 20%"
+  },
+  "usageDisclosure": {
+    "ariaLabel": "Usage details status",
+    "title": "Informational plan details — usage is not yet enforced",
+    "paragraphs": [
+      "AI usage is intended to be weighted by model tier and resource consumption. Exact allowances and model weighting are not configured. Usage resets are described relative to the billing cycle, with no carry-over. No overage or top-up is offered.",
+      "Image and video generation, exclusive model listings, and 70+ AI tools are not currently available in Gembrass AI."
     ]
   },
+  "plansAriaLabel": "Gembrass AI plans",
+  "currencySymbol": "$",
+  "pricePeriod": "/month",
+  "recommendedLabel": "Most popular",
+  "planFeatureLabel": "Usage & model access",
+  "unavailablePaidCta": "Contact support",
+  "pricingDisclaimer": {
+    "bold": "Clear pricing, no hidden terms.",
+    "text": "Check the billing interval and total shown before purchase.",
+    "questionLink": "Questions?"
+  },
+  "trust": [
+    {
+      "icon": "shield",
+      "title": "Know what you choose",
+      "description": "Plan and billing details shown up front"
+    },
+    {
+      "icon": "gem",
+      "title": "Room to grow",
+      "description": "Choose a plan that suits your workflow"
+    },
+    {
+      "icon": "help",
+      "title": "Help is close at hand",
+      "description": "Visit the help center with questions"
+    }
+  ],
+  "faqHeading": {
+    "eyebrow": "Straight answers",
+    "titleLead": "Questions about",
+    "titleAccent": "plans?",
+    "description": "Details to help you choose a plan with confidence."
+  },
+  "faqs": [
+    {
+      "question": "How does annual billing work?",
+      "answer": "The annual prices shown are monthly equivalents when billed yearly. Basic, Plus, and Ultra are shown at 20% below their monthly rates; the annual amount is charged as presented at checkout."
+    },
+    {
+      "question": "Can I change my plan later?",
+      "answer": "Plan availability and billing options are shown during checkout. You can review the terms there before confirming a purchase."
+    },
+    {
+      "question": "How is AI usage measured?",
+      "answer": "Usage is intended to be weighted by model tier and resource consumption. Exact allowances, weighting rates, and the baseline for relative comparisons are not configured yet. These plan descriptions are informational only and are not enforced."
+    },
+    {
+      "question": "When does usage reset?",
+      "answer": "The intended usage cycle follows the subscription billing cycle, with no unused usage carried over. Usage tracking and enforcement are not active yet."
+    },
+    {
+      "question": "Which features are available today?",
+      "answer": "The current product provides an AI chat workspace. Image generation, video generation, and the 70+ AI tools listed as planned are not currently available. Model access and plan usage descriptions are not yet enforced."
+    }
+  ],
   "plans": [
     {
       "name": "Free",
